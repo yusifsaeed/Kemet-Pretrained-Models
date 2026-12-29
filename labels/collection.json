@@ -1,0 +1,534 @@
+{
+  "Akhenaten": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "Amarna",
+    "description": "Akhenaten founded a new capital at Amarna and placed the sun disk, the Aten, at the center of royal worship.",
+    "look_for": "A long face, a narrow chin and full lips distinguish many Amarna portraits.",
+    "source": "https://www.metmuseum.org/art/collection/search/544056",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14
+    }
+  },
+  "Al-Hakim Mosque": {
+    "category": "Mosque",
+    "period": "Fatimid period",
+    "context": "Historic Cairo",
+    "description": "Two monumental minarets mark the corners of this mosque beside Bab al-Futuh. The caliph al-Hakim completed a project begun by his father.",
+    "look_for": "Square stone enclosures around the bases of the minarets.",
+    "source": "https://egymonuments.gov.eg/monuments/mosque-of-al-hakim-bi-amr-allah/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.67,
+      "f1": 0.8,
+      "support": 3
+    }
+  },
+  "Amenhotep III and Tiye": {
+    "category": "Sculpture",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "In the famous family group, Queen Tiye sits at the same scale as Amenhotep III. Their daughters appear as much smaller figures.",
+    "look_for": "Two seated figures of equal height on one broad seat.",
+    "source": "https://egyptianmuseumcairo.eg/artefacts/colossal-statuary-group-of-amenhotep-iii/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.84,
+      "f1": 0.91,
+      "support": 25
+    }
+  },
+  "Amr ibn al-As Mosque": {
+    "category": "Mosque",
+    "period": "Early Islamic period",
+    "context": "Fustat, Cairo",
+    "description": "The mosque began as a gathering place in Fustat, Egypt’s first Islamic capital. Centuries of rebuilding have changed its appearance.",
+    "look_for": "Long rows of columns and arches around an open courtyard.",
+    "source": "https://egymonuments.gov.eg/monuments/the-mosque-of-amr-ibn-al-as/",
+    "test": {
+      "precision": 0.97,
+      "recall": 0.97,
+      "f1": 0.97,
+      "support": 37
+    }
+  },
+  "Azhar Mosque": {
+    "category": "Mosque",
+    "period": "Fatimid period",
+    "context": "Historic Cairo",
+    "description": "Al-Azhar grew from a mosque in the new Fatimid capital into a major center of Islamic learning. Later rulers added their own minarets.",
+    "look_for": "Minarets with different crowns rising above a pale courtyard.",
+    "source": "https://next.archnet.org/sites/2311",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    }
+  },
+  "Babylon Fortress": {
+    "category": "Landmark",
+    "period": "Roman period",
+    "context": "Old Cairo",
+    "description": "The Roman stronghold of Babylon guarded a strategic stretch of the Nile. Several churches in Old Cairo stand within or above its walls.",
+    "look_for": "Heavy round towers and alternating bands of brick and stone.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/al-fustat-old-cairo/",
+    "test": {
+      "precision": 0.93,
+      "recall": 1.0,
+      "f1": 0.96,
+      "support": 13
+    }
+  },
+  "Bent Pyramid of Sneferu": {
+    "category": "Pyramid",
+    "period": "Old Kingdom",
+    "context": "Dahshur",
+    "description": "Sneferu’s builders changed the angle of this pyramid partway up. Extensive areas of smooth limestone casing survive on its sides.",
+    "look_for": "A sharp change from steep lower faces to a gentler summit.",
+    "source": "https://egymonuments.gov.eg/monuments/the-bent-pyramid/",
+    "test": {
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1": 0.98,
+      "support": 54
+    }
+  },
+  "Bibliotheca Alexandrina": {
+    "category": "Landmark",
+    "period": "Modern era",
+    "context": "Alexandria",
+    "description": "The modern library opened in 2002 on Alexandria’s waterfront. Its circular reading hall recalls the city’s ancient tradition of scholarship.",
+    "look_for": "A sloping disk of glass above a wall carved with characters from many scripts.",
+    "source": "https://www.experienceegypt.eg/en/city/27/alexandria-",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 10
+    }
+  },
+  "Bust of Ramesses II": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "19th dynasty",
+    "description": "Ramesses II commissioned enormous statues for his temples. Surviving heads and upper bodies reveal how sculptors shaped features to be seen from below.",
+    "look_for": "A royal headdress framing a broad face in an upper-body view.",
+    "source": "https://egymonuments.gov.eg/monuments/the-ramesseum-the-temple-of-ramses-ii/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.97,
+      "support": 19
+    }
+  },
+  "Cairo Tower": {
+    "category": "Landmark",
+    "period": "Modern era",
+    "context": "Gezira, Cairo",
+    "description": "Cairo Tower rises from an island in the Nile. Its lattice widens at the top like the petals of a lotus flower.",
+    "look_for": "A narrow concrete shaft wrapped in a diamond pattern.",
+    "source": "https://sis.gov.eg/en/egypt/tourism/landmarks/cairo-tower/",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    }
+  },
+  "Colossi of Memnon": {
+    "category": "Sculpture",
+    "period": "New Kingdom",
+    "context": "West Bank, Luxor",
+    "description": "The two seated figures portray Amenhotep III. They once flanked the entrance to his vast mortuary temple on the Nile floodplain.",
+    "look_for": "A pair of weathered stone giants with their hands resting on their knees.",
+    "source": "https://egymonuments.gov.eg/world-heritage/ancient-thebes-and-its-necropolis/",
+    "test": {
+      "precision": 0.94,
+      "recall": 1.0,
+      "f1": 0.97,
+      "support": 49
+    }
+  },
+  "Egyptian Museum (Tahrir)": {
+    "category": "Landmark",
+    "period": "Modern era",
+    "context": "Tahrir Square, Cairo",
+    "description": "The Egyptian Museum opened in 1902 to house antiquities from across Egypt. Its main galleries surround a soaring central hall.",
+    "look_for": "A deep arched entrance set in a symmetrical, salmon-colored facade.",
+    "source": "https://egymonuments.gov.eg/en/subportals-group/the-egyptian-museum",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    }
+  },
+  "Great Hypostyle Hall of Karnak": {
+    "category": "Temple",
+    "period": "New Kingdom",
+    "context": "Karnak, Luxor",
+    "description": "A forest of 134 columns once supported the roof of this hall. The taller central row let daylight through windows high above the aisles.",
+    "look_for": "Massive columns covered with reliefs and topped by papyrus capitals.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/karnak/",
+    "test": {
+      "precision": 0.88,
+      "recall": 1.0,
+      "f1": 0.93,
+      "support": 14
+    }
+  },
+  "Great Pyramids of Giza": {
+    "category": "Pyramid",
+    "period": "Old Kingdom",
+    "context": "Giza Plateau",
+    "description": "Khufu, Khafre and Menkaure built their royal tombs here. Khafre’s pyramid still wears a cap of smooth casing stones near its summit.",
+    "look_for": "Three main pyramids of different sizes on a desert plateau.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.99,
+      "f1": 1.0,
+      "support": 105
+    }
+  },
+  "Hanging Church": {
+    "category": "Landmark",
+    "period": "Coptic heritage",
+    "context": "Old Cairo",
+    "description": "The Church of the Virgin Mary spans two towers of the Roman fortress of Babylon. Its elevated position gave it the name Hanging Church.",
+    "look_for": "A stairway leading up to twin bell towers and intricate wooden screens inside.",
+    "source": "https://egymonuments.gov.eg/monuments/the-hanging-church",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    }
+  },
+  "Hatshepsut Face": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "Hatshepsut ruled Egypt as pharaoh. Her sculptors combined individual features with the formal headdresses used by generations of kings.",
+    "look_for": "A close view of the face, curved brows and traces of a royal headdress.",
+    "source": "https://www.metmuseum.org/art/collection/search/544450",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    }
+  },
+  "Hatshepsut Statue": {
+    "category": "Sculpture",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "At her temple at Deir el-Bahari, Hatshepsut appeared in several poses. Some statues show her kneeling with an offering jar in each hand.",
+    "look_for": "The pose and royal regalia, including a ceremonial beard on some figures.",
+    "source": "https://www.metmuseum.org/art/collection/search/544449",
+    "test": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.86,
+      "support": 12
+    }
+  },
+  "Hatshepsut Temple": {
+    "category": "Temple",
+    "period": "New Kingdom",
+    "context": "Deir el-Bahari, Luxor",
+    "description": "Hatshepsut’s mortuary temple rises in three terraces against the limestone cliffs. Its reliefs tell the story of an expedition to Punt.",
+    "look_for": "Long horizontal colonnades cut by a central ramp.",
+    "source": "https://egymonuments.gov.eg/monuments/hatshepsut-temple",
+    "test": {
+      "precision": 0.96,
+      "recall": 1.0,
+      "f1": 0.98,
+      "support": 24
+    }
+  },
+  "Head of Amenhotep III": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "Amenhotep III commissioned statues on an extraordinary scale. Some surviving heads once belonged to colossal figures that stood in temples.",
+    "look_for": "Full cheeks, almond-shaped eyes and the outline of a royal crown.",
+    "source": "https://egyptianmuseumcairo.eg/artefacts/colossal-statuary-group-of-amenhotep-iii/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.89,
+      "f1": 0.94,
+      "support": 9
+    }
+  },
+  "Ibn Tulun Mosque": {
+    "category": "Mosque",
+    "period": "Tulunid period",
+    "context": "Cairo",
+    "description": "Ahmad ibn Tulun built this ninth-century mosque in his new capital, al-Qata’i. A broad outer enclosure separates the prayer space from the city.",
+    "look_for": "A minaret with an exterior spiral stair and a vast arcaded courtyard.",
+    "source": "https://egymonuments.gov.eg/monuments/ahmad-ibn-tulun-mosque/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.86,
+      "f1": 0.92,
+      "support": 7
+    }
+  },
+  "Isis with her child": {
+    "category": "Sculpture",
+    "period": "Ancient Egypt",
+    "context": "Isis and Horus",
+    "description": "The goddess Isis shelters the young Horus in her lap. Small versions of this scene were dedicated at temples as offerings.",
+    "look_for": "A seated mother supporting a small child across her knees.",
+    "source": "https://www.metmuseum.org/art/collection/search/553002",
+    "test": {
+      "precision": 0.84,
+      "recall": 1.0,
+      "f1": 0.91,
+      "support": 16
+    }
+  },
+  "Khan el-Khalili": {
+    "category": "Landmark",
+    "period": "Mamluk origins",
+    "context": "Historic Cairo",
+    "description": "Khan el-Khalili grew around a medieval trading inn. Merchants and craftspeople still work in its network of narrow lanes.",
+    "look_for": "Tightly packed shops, hanging lamps and carved stone gateways.",
+    "source": "https://www.experienceegypt.eg/en/city/1/cairo-giza",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    }
+  },
+  "King Thutmose III": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "Thutmose III shared the throne with Hatshepsut before ruling alone. His building projects included the Festival Hall at Karnak.",
+    "look_for": "A royal headdress and a youthful face. Inscriptions can help distinguish similar royal portraits.",
+    "source": "https://egyptianmuseumcairo.eg/artefacts/statues-of-tuthmosis-iii/",
+    "test": {
+      "precision": 0.91,
+      "recall": 0.62,
+      "f1": 0.74,
+      "support": 16
+    }
+  },
+  "Mask of Tutankhamun": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "Valley of the Kings, Luxor",
+    "description": "Tutankhamun’s gold funerary mask covered the head and shoulders of his mummy. A cobra and a vulture share the forehead of the striped headdress.",
+    "look_for": "Blue inlay against gold and a long braided ceremonial beard.",
+    "source": "https://egymonuments.gov.eg/en/news/the-british-telegraph-king-tutankhamuns-mask-a-must-see-tourist-icon",
+    "test": {
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.99,
+      "support": 40
+    }
+  },
+  "Mosque of Al Mahmudiyah": {
+    "category": "Mosque",
+    "period": "Ottoman period",
+    "context": "Citadel Square, Cairo",
+    "description": "Mahmud Pasha built this mosque in 1567. Its design echoes the nearby complex of Sultan Hasan, particularly the placement of the burial chamber.",
+    "look_for": "A single slender minaret beside a domed tomb facing the Citadel.",
+    "source": "https://www.archnet.org/sites/2340",
+    "test": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.67,
+      "support": 3
+    }
+  },
+  "Muhammad Ali Mosque (Citadel)": {
+    "category": "Mosque",
+    "period": "19th century",
+    "context": "Cairo Citadel",
+    "description": "Muhammad Ali Pasha built this mosque high inside the Citadel. Alabaster cladding on the lower walls gave it its popular name, the Alabaster Mosque.",
+    "look_for": "Two pencil-thin minarets framing a central dome and cascading half-domes.",
+    "source": "https://egymonuments.gov.eg/monuments/muhammad-ali-mosque/",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    }
+  },
+  "Muizz Street": {
+    "category": "Landmark",
+    "period": "Fatimid origins",
+    "context": "Historic Cairo",
+    "description": "Al-Muizz follows the main route through the old walled city. Mosques, schools, fountains and mausoleums from successive dynasties line its length.",
+    "look_for": "A continuous street of ornate stone facades, domes and minarets.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/al-muizz-street/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.67,
+      "f1": 0.8,
+      "support": 3
+    }
+  },
+  "Nefertiti": {
+    "category": "Portrait",
+    "period": "New Kingdom",
+    "context": "Amarna",
+    "description": "Queen Nefertiti appears alongside Akhenaten in scenes of worship of the Aten. Her tall, flat-topped crown gives her best-known portrait its distinctive outline.",
+    "look_for": "A long neck, high cheekbones and a crown that widens at the top.",
+    "source": "https://www.metmuseum.org/art/collection/search/545803",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 24
+    }
+  },
+  "Pyramid of Djoser": {
+    "category": "Pyramid",
+    "period": "Old Kingdom",
+    "context": "Saqqara",
+    "description": "Djoser’s builders stacked six receding levels to form the Step Pyramid. It stands inside a vast stone enclosure of courtyards and ritual buildings.",
+    "look_for": "Six broad steps breaking the skyline in place of a smooth slope.",
+    "source": "https://egymonuments.gov.eg/monuments/the-step-pyramid-complex-of-djoser",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.98,
+      "support": 26
+    }
+  },
+  "Qaitbay Castle": {
+    "category": "Landmark",
+    "period": "Mamluk period",
+    "context": "Alexandria",
+    "description": "Sultan Qaitbay built this fort to protect Alexandria’s harbor on the former site of the Pharos lighthouse.",
+    "look_for": "A pale square keep with round corner towers beside the sea.",
+    "source": "https://egymonuments.gov.eg/monuments/qaitbay-fort/",
+    "test": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    }
+  },
+  "Ramesseum": {
+    "category": "Temple",
+    "period": "New Kingdom",
+    "context": "West Bank, Luxor",
+    "description": "The Ramesseum was the mortuary temple of Ramesses II. Fragments of a fallen colossal statue lie among its courtyards.",
+    "look_for": "A broken granite colossus, rows of columns and massive gateway walls.",
+    "source": "https://egymonuments.gov.eg/monuments/the-ramesseum-the-temple-of-ramses-ii/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.94,
+      "f1": 0.97,
+      "support": 18
+    }
+  },
+  "Sphinx": {
+    "category": "Sculpture",
+    "period": "Old Kingdom",
+    "context": "Giza Plateau",
+    "description": "Carved from the limestone bedrock at Giza, the Great Sphinx combines a lion’s body with a royal human head. It faces east toward the rising sun.",
+    "look_for": "Outstretched paws and a striped royal headdress above a weathered face.",
+    "source": "https://egymonuments.gov.eg/monuments/the-great-sphinx/",
+    "test": {
+      "precision": 0.97,
+      "recall": 1.0,
+      "f1": 0.99,
+      "support": 73
+    }
+  },
+  "Statue of King Zoser": {
+    "category": "Sculpture",
+    "period": "Old Kingdom",
+    "context": "Saqqara",
+    "description": "Zoser is another spelling of Djoser. His seated statue was placed in a small enclosed chamber near the Step Pyramid, with holes through which the king could symbolically see offerings.",
+    "look_for": "A seated figure wrapped in a close-fitting robe with one arm across the chest.",
+    "source": "https://egyptianmuseumcairo.eg/artefacts/statue-of-djoser/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1": 0.96,
+      "support": 24
+    }
+  },
+  "Statue of Ramesses II": {
+    "category": "Sculpture",
+    "period": "New Kingdom",
+    "context": "19th dynasty",
+    "description": "Ramesses II used statues to mark temple entrances across Egypt and Nubia. Smaller members of the royal family sometimes stand beside his legs.",
+    "look_for": "A full royal figure with a crown or headcloth and inscribed names on the base.",
+    "source": "https://egymonuments.gov.eg/collections/ramses-ii-as-standard-bearer-6/",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.95,
+      "support": 31
+    }
+  },
+  "Statue of Tutankhamun with Ankhesenamun": {
+    "category": "Sculpture",
+    "period": "New Kingdom",
+    "context": "18th dynasty",
+    "description": "Tutankhamun and his queen Ankhesenamun appear together in royal art. Their images preserve the softer modeling associated with the end of the Amarna period.",
+    "look_for": "A royal couple shown together, with distinct headdresses and dress.",
+    "source": "https://egyptianmuseumcairo.eg/artefact-category/new-kingdom/",
+    "test": {
+      "precision": 0.73,
+      "recall": 1.0,
+      "f1": 0.84,
+      "support": 16
+    }
+  },
+  "Temple of Isis at Philae": {
+    "category": "Temple",
+    "period": "Ptolemaic and Roman periods",
+    "context": "Agilkia Island, Aswan",
+    "description": "The sanctuary of Isis once stood on Philae. Conservators moved its stone buildings to nearby Agilkia Island to save them from rising water.",
+    "look_for": "Twin gateway towers with large carved figures and colonnades beside the Nile.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/philae",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.94,
+      "f1": 0.97,
+      "support": 16
+    }
+  },
+  "Temple of Kom Ombo": {
+    "category": "Temple",
+    "period": "Ptolemaic and Roman periods",
+    "context": "Kom Ombo, Aswan",
+    "description": "This temple served two gods, the crocodile god Sobek and the falcon god Haroeris. Parallel routes lead through the complex to separate sanctuaries.",
+    "look_for": "Paired entrances and matching rows of columns on two axes.",
+    "source": "https://egymonuments.gov.eg/monuments/kom-ombo-temple",
+    "test": {
+      "precision": 0.93,
+      "recall": 0.89,
+      "f1": 0.91,
+      "support": 28
+    }
+  },
+  "The Great Temple of Ramesses II": {
+    "category": "Temple",
+    "period": "New Kingdom",
+    "context": "Abu Simbel, Nubia",
+    "description": "Ramesses II had this temple cut into a cliff above the Nile. Twice a year, sunlight reaches deep into the sanctuary and illuminates three seated figures.",
+    "look_for": "Four colossal seated kings framing a small doorway. One has lost its upper body.",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/abu-simbel",
+    "test": {
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.98,
+      "support": 45
+    }
+  }
+}
